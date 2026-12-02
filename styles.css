@@ -515,6 +515,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Contact */
 .contact-section { position: relative; overflow: hidden; padding-bottom: 120px; }
+.contact-section > .container { padding-inline: var(--page-x); }
 .contact-main {
   display: grid;
   grid-template-columns: minmax(0, 530px) minmax(360px, 520px);
